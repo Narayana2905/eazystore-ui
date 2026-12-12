@@ -1,13 +1,50 @@
 import PageHeading from "./PageHeading";
 import ProductListings from "./ProductListings";
-import products from "../data/products";
+import apiClient from "../apiClient";
+import { useState, useEffect } from "react";
 export default function Home() {
+  const [products, setProducts] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState(null);
+  async function fetchProducts() {
+    try{
+    const response = await apiClient.get("/products");
+    setProducts(response.data);
+  }
+    catch (error) {
+      setError(error.response?.data?.message ||
+        "An error occurred while fetching products.");
+    }
+    finally {
+      setLoading(false);
+    }
+  };
+  useEffect(() => {
+    fetchProducts();
+  }, []);
+
+  
+
+  if(loading){
+    return(
+      <div className="flex items-center justify-center min-h-screen">
+        <span className="text-xl font-semibold">Loading products...</span>
+      </div>
+    )
+  }
+  if(error){
+     return(
+      <div className="flex items-center justify-center min-h-screen">
+        <span className="text-xl font-semibold">Error loading products...</span>
+      </div>
+    )
+  }
   return (
-    <div className="home-container">
-        <PageHeading title="PageHeading - PageTitle" >
-            Home - PageHeading - PageTitle
-        </PageHeading>
-        <ProductListings products={products} />
+    <div className="max-w-[1152px] mx-auto px-6 py-8">
+      <PageHeading title="PageHeading - PageTitle">
+        Home - PageHeading - PageTitle
+      </PageHeading>
+      <ProductListings products={products} />
     </div>
-  )
+  );
 }
