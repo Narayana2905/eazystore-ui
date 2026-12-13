@@ -1,46 +1,11 @@
 import PageHeading from "./PageHeading";
 import ProductListings from "./ProductListings";
 import apiClient from "../apiClient";
-import { useState, useEffect } from "react";
+import { useLoaderData } from "react-router-dom";
 export default function Home() {
-  const [products, setProducts] = useState([]);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState(null);
-  async function fetchProducts() {
-    try{
-    const response = await apiClient.get("/products");
-    setProducts(response.data);
-  }
-    catch (error) {
-      setError(error.response?.data?.message ||
-        "An error occurred while fetching products.");
-    }
-    finally {
-      setLoading(false);
-    }
-  };
-  useEffect(() => {
-    fetchProducts();
-  }, []);
-
-  
-
-  if(loading){
-    return(
-      <div className="flex items-center justify-center min-h-screen">
-        <span className="text-xl font-semibold">Loading products...</span>
-      </div>
-    )
-  }
-  if(error){
-     return(
-      <div className="flex items-center justify-center min-h-screen">
-        <span className="text-xl font-semibold">Error loading products...</span>
-      </div>
-    )
-  }
+    const products = useLoaderData();  
   return (
-    <div className="max-w-[1152px] mx-auto px-6 py-8">
+    <div className="max-w-6xl mx-auto px-6 py-8">
       <PageHeading title="PageHeading - PageTitle">
         Home - PageHeading - PageTitle
       </PageHeading>
@@ -48,3 +13,14 @@ export default function Home() {
     </div>
   );
 }
+
+
+export async function productsLoader() {
+    try{
+    const response = await apiClient.get("/products");
+    return response.data;
+  }
+    catch (error) {
+      throw new Response(error.message || "Failed to fetch products", { status: error.status || 500 });
+    }
+  };

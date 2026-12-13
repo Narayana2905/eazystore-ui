@@ -1,7 +1,8 @@
 import Price from "./Price";
+import { Link } from "react-router-dom";
 export default function ProductCard({ product }) {
   return (
-    <div className="w-72 rounded-md mx-auto border border-gray-300 flex flex-col shadow-md overflow-hidden transition-transform duration-300 bg-white hover:scale-105">
+    <Link to={`/products/${product.productid}`} state = {{product}}  className="w-72 rounded-md mx-auto border border-gray-300 flex flex-col shadow-md overflow-hidden transition-transform duration-300 bg-white hover:scale-105">
       <div className="relative w-full h-72 border-b border-gray-300 overflow-hidden">
         <img
           src={product.imageUrl}
@@ -19,6 +20,6 @@ export default function ProductCard({ product }) {
           </div>
         </div>
       </div>
-    </div>
+    </Link>
   );
 }
