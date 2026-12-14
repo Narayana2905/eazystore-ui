@@ -1,9 +1,12 @@
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faTags, faShoppingBasket } from "@fortawesome/free-solid-svg-icons";
 import { Link , NavLink } from "react-router-dom";
-import "react";
+import {useContext} from "react";
+import { useCart } from "../store/cart-context.jsx";
 
 export default function Header() {
+  // const {totalQuantity} = useContext(CartContext);
+  const {totalQuantity} = useCart();
   const navlinkClass = "text-center text-lg font-semibold text-primary font-primary py-2";
   return (
     <>
@@ -46,6 +49,7 @@ export default function Header() {
               <li>
                 <Link to="/cart" className="text-primary py-2">
                   <FontAwesomeIcon icon={faShoppingBasket} />
+                  <div className="">{totalQuantity}</div>
                 </Link>
               </li>
             </ul>

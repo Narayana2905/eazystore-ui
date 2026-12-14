@@ -1,6 +1,6 @@
 const products = [
   {
-    productid: 1,
+    productId: 1,
     name: "Wireless Headphones",
     description: "Premium wireless headphones with noise cancellation.",
     price: 49.99,
@@ -8,7 +8,7 @@ const products = [
     popularity: "95"
   },
   {
-    productid: 2,
+    productId: 2,
     name: "Smart Watch",
     description: "Smart watch with fitness tracking and heart rate monitoring.",
     price: 79.99,
@@ -16,7 +16,7 @@ const products = [
     popularity: "92"
   },
   {
-    productid: 3,
+    productId: 3,
     name: "Bluetooth Speaker",
     description: "Portable speaker with powerful bass and clear sound.",
     price: 34.50,
@@ -24,7 +24,7 @@ const products = [
     popularity: "88"
   },
   {
-    productid: 4,
+    productId: 4,
     name: "Gaming Mouse",
     description: "Ergonomic gaming mouse with customizable RGB lighting.",
     price: 24.99,
@@ -32,7 +32,7 @@ const products = [
     popularity: "86"
   },
   {
-    productid: 5,
+    productId: 5,
     name: "Mechanical Keyboard",
     description: "Mechanical keyboard with tactile switches and backlighting.",
     price: 59.99,
@@ -40,7 +40,7 @@ const products = [
     popularity: "90"
   },
   {
-    productid: 6,
+    productId: 6,
     name: "Laptop Backpack",
     description: "Water-resistant backpack with a padded laptop compartment.",
     price: 39.99,
@@ -48,7 +48,7 @@ const products = [
     popularity: "82"
 //   },
 //   {
-//     productid: 7,
+//     productId: 7,
 //     name: "USB-C Hub",
 //     description: "Multiport USB-C hub with HDMI and USB connectivity.",
 //     price: 29.99,
@@ -56,7 +56,7 @@ const products = [
 //     popularity: "80"
 //   },
 //   {
-//     productid: 8,
+//     productId: 8,
 //     name: "Portable SSD",
 //     description: "Fast external SSD for secure data storage and backups.",
 //     price: 89.99,
@@ -64,7 +64,7 @@ const products = [
 //     popularity: "94"
 //   },
 //   {
-//     productid: 9,
+//     productId: 9,
 //     name: "Webcam HD",
 //     description: "Full HD webcam for video calls and online meetings.",
 //     price: 44.99,
@@ -72,7 +72,7 @@ const products = [
 //     popularity: "78"
 //   },
 //   {
-//     productid: 10,
+//     productId: 10,
 //     name: "Wireless Charger",
 //     description: "Fast wireless charging pad for compatible smartphones.",
 //     price: 19.99,
@@ -80,7 +80,7 @@ const products = [
 //     popularity: "85"
 //   },
 //   {
-//     productid: 11,
+//     productId: 11,
 //     name: "Running Shoes",
 //     description: "Lightweight running shoes with comfortable cushioning.",
 //     price: 64.99,
@@ -88,7 +88,7 @@ const products = [
 //     popularity: "91"
 //   },
 //   {
-//     productid: 12,
+//     productId: 12,
 //     name: "Travel Mug",
 //     description: "Insulated stainless steel mug that keeps drinks hot or cold.",
 //     price: 14.99,
@@ -96,7 +96,7 @@ const products = [
 //     popularity: "76"
 //   },
 //   {
-//     productid: 13,
+//     productId: 13,
 //     name: "Desk Lamp",
 //     description: "Adjustable LED desk lamp with multiple brightness settings.",
 //     price: 27.50,
@@ -104,7 +104,7 @@ const products = [
 //     popularity: "79"
 //   },
 //   {
-//     productid: 14,
+//     productId: 14,
 //     name: "Fitness Tracker",
 //     description: "Activity tracker with sleep monitoring and step counting.",
 //     price: 54.99,
@@ -112,7 +112,7 @@ const products = [
 //     popularity: "87"
 //   },
 //   {
-//     productid: 15,
+//     productId: 15,
 //     name: "Coffee Maker",
 //     description: "Compact coffee machine for freshly brewed coffee at home.",
 //     price: 69.99,
@@ -120,7 +120,7 @@ const products = [
 //     popularity: "89"
 //   },
 //   {
-//     productid: 16,
+//     productId: 16,
 //     name: "Sunglasses",
 //     description: "Modern UV-protection sunglasses with stylish frames.",
 //     price: 22.99,
@@ -128,7 +128,7 @@ const products = [
 //     popularity: "74"
 //   },
 //   {
-//     productid: 17,
+//     productId: 17,
 //     name: "Water Bottle",
 //     description: "Reusable insulated water bottle with leakproof design.",
 //     price: 18.50,
@@ -136,7 +136,7 @@ const products = [
 //     popularity: "83"
 //   },
 //   {
-//     productid: 18,
+//     productId: 18,
 //     name: "Tablet Stand",
 //     description: "Foldable adjustable stand for tablets and smartphones.",
 //     price: 16.99,
@@ -144,7 +144,7 @@ const products = [
 //     popularity: "72"
 //   },
 //   {
-//     productid: 19,
+//     productId: 19,
 //     name: "Power Bank",
 //     description: "High-capacity portable power bank with fast charging.",
 //     price: 32.99,
@@ -152,7 +152,7 @@ const products = [
 //     popularity: "93"
 //   },
 //   {
-//     productid: 20,
+//     productId: 20,
 //     name: "Electric Toothbrush",
 //     description: "Rechargeable electric toothbrush with multiple cleaning modes.",
 //     price: 42.99,
@@ -160,7 +160,7 @@ const products = [
 //     popularity: "81"
 //   },
 //   {
-//     productid: 21,
+//     productId: 21,
 //     name: "Air Purifier",
 //     description: "Compact air purifier with HEPA filtration technology.",
 //     price: 119.99,
@@ -168,7 +168,7 @@ const products = [
 //     popularity: "96"
 //   },
 //   {
-//     productid: 22,
+//     productId: 22,
 //     name: "Yoga Mat",
 //     description: "Non-slip exercise mat for yoga and home workouts.",
 //     price: 25.99,
@@ -176,7 +176,7 @@ const products = [
 //     popularity: "77"
 //   },
 //   {
-//     productid: 23,
+//     productId: 23,
 //     name: "Digital Camera",
 //     description: "Compact digital camera for everyday photography.",
 //     price: 199.99,
@@ -184,7 +184,7 @@ const products = [
 //     popularity: "97"
 //   },
 //   {
-//     productid: 24,
+//     productId: 24,
 //     name: "Smart Bulb",
 //     description: "Wi-Fi enabled smart LED bulb with adjustable colors.",
 //     price: 12.99,
@@ -192,7 +192,7 @@ const products = [
 //     popularity: "84"
 //   },
 //   {
-//     productid: 25,
+//     productId: 25,
 //     name: "Wall Clock",
 //     description: "Minimalist modern wall clock for home decoration.",
 //     price: 21.99,
@@ -200,7 +200,7 @@ const products = [
 //     popularity: "69"
 //   },
 //   {
-//     productid: 26,
+//     productId: 26,
 //     name: "Electric Kettle",
 //     description: "Fast-boiling electric kettle with automatic shut-off.",
 //     price: 35.99,
@@ -208,7 +208,7 @@ const products = [
 //     popularity: "88"
 //   },
 //   {
-//     productid: 27,
+//     productId: 27,
 //     name: "Gaming Controller",
 //     description: "Wireless gaming controller with responsive buttons.",
 //     price: 45.99,
@@ -216,7 +216,7 @@ const products = [
 //     popularity: "90"
 //   },
 //   {
-//     productid: 28,
+//     productId: 28,
 //     name: "Desk Organizer",
 //     description: "Multi-compartment desk organizer for office supplies.",
 //     price: 17.99,
@@ -224,7 +224,7 @@ const products = [
 //     popularity: "71"
 //   },
 //   {
-//     productid: 29,
+//     productId: 29,
 //     name: "Mini Projector",
 //     description: "Portable mini projector for home entertainment.",
 //     price: 149.99,
@@ -232,7 +232,7 @@ const products = [
 //     popularity: "86"
 //   },
 //   {
-//     productid: 30,
+//     productId: 30,
 //     name: "Electric Blender",
 //     description: "Powerful kitchen blender for smoothies and food preparation.",
 //     price: 55.99,

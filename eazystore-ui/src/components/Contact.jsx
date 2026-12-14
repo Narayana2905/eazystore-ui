@@ -1,10 +1,10 @@
-import PageTitle from "./PageTitle";
 import { Form } from "react-router-dom";
+import PageTitle from "./PageTitle";
 // import { redirect } from "react-router-dom";
-import apiClient from "../apiClient";
-import { useActionData, useNavigation, useSubmit } from "react-router-dom";
 import { useEffect, useRef } from "react";
+import { useActionData, useNavigation, useSubmit } from "react-router-dom";
 import { toast } from "react-toastify";
+import apiClient from "../store/apiClient";
 
 export default function Contact() {
   const actionData = useActionData();
@@ -22,7 +22,7 @@ export default function Contact() {
   const handleSubmit = (event) => {
     event.preventDefault();
     const userConfirmed = window.confirm(
-      "Are you sure you want to submit the form?"
+      "Are you sure you want to submit the form?",
     );
 
     if (userConfirmed) {
@@ -154,7 +154,7 @@ export async function contactAction({ request, params }) {
   } catch (error) {
     throw new Response(
       error.message || "Failed to submit your message. Please try again.",
-      { status: error.status || 500 }
+      { status: error.status || 500 },
     );
   }
 }
